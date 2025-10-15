@@ -1,0 +1,22 @@
+[16:31:27] [ServerMain/WARN]: Invalid registry value type detected for PerfOS counters. Should be REG_DWORD. Ignoring: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PerfOS\Performance\Disable Performance Counters.
+[16:31:31] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[16:31:33] [ServerMain/INFO]: Loaded 1407 recipes
+[16:31:33] [ServerMain/INFO]: Loaded 1520 advancements
+[16:31:33] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[16:31:33] [Server thread/INFO]: Loading properties
+[16:31:33] [Server thread/INFO]: Default game type: SURVIVAL
+[16:31:33] [Server thread/INFO]: Generating keypair
+[16:31:33] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:31:33] [Server thread/INFO]: Using default channel type
+[16:31:33] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:31:33] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:31:33] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:31:33] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:31:33] [Server thread/INFO]: Preparing level "world"
+[16:31:34] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:31:34] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[16:31:34] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[16:31:35] [Server thread/INFO]: Time elapsed: 674 ms
+[16:31:35] [Server thread/INFO]: Done (1.153s)! For help, type "help"
+[16:32:35] [Server thread/INFO]: valhalla[/127.0.0.1:65477] logged in with entity id 43 at (-1812.9796475643734, -50.0, 6145.660749740003)
+[16:32:35] [Server thread/INFO]: valhalla joined the game
